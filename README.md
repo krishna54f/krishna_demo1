@@ -1,4 +1,4 @@
 # krishna_demo1
 this is my frist project
 <br>
-author- krishnagopal
+author- krishnagopal sahoo
